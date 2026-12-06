@@ -1,16 +1,15 @@
 class Tetherless < Formula
-  desc "Use an Android phone's mobile data on a Mac as app traffic instead of tethering"
+  desc "Use an Android phone's mobile data on a computer as app traffic instead of tethering"
   homepage "https://github.com/seeeeeeong/tetherless"
-  url "https://github.com/seeeeeeong/tetherless/archive/refs/tags/v0.5.0.tar.gz"
-  sha256 "6b672caff8f120f15640c9631ca849a018e93c2a7bd351edf6f9769dfdc2593a"
+  url "https://github.com/seeeeeeong/tetherless/archive/refs/tags/v0.6.0.tar.gz"
+  sha256 "1fea41aa759e7fd7c890378165225f58651d71cec7770d617691125c262ab0f0"
   license "Apache-2.0"
 
-  depends_on :macos
   depends_on "sing-box"
 
   def install
-    bin.install "mac/tetherless"
-    pkgshare.install "mac/config.example"
+    bin.install "cli/tetherless"
+    pkgshare.install "cli/config.example"
   end
 
   def caveats
