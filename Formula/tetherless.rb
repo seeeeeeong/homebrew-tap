@@ -1,8 +1,8 @@
 class Tetherless < Formula
   desc "Use an Android phone's mobile data on a computer as app traffic, not tethering"
   homepage "https://github.com/seeeeeeong/tetherless"
-  url "https://github.com/seeeeeeong/tetherless/archive/refs/tags/v0.8.1.tar.gz"
-  sha256 "2d7fbfbef863a63976ed3b2d781f8b57d80cbb3bba52614cccaa396ca9643a78"
+  url "https://github.com/seeeeeeong/tetherless/archive/refs/tags/v0.8.2.tar.gz"
+  sha256 "cfbb805c25a21234765461abe7e4f01c6ae505359fa448f234e12ffeddef86aa"
   license "Apache-2.0"
 
   on_macos do
@@ -18,8 +18,8 @@ class Tetherless < Formula
     end
 
     resource "menu-bar-app" do
-      url "https://github.com/seeeeeeong/tetherless/releases/download/v0.8.1/Tetherless-macos.zip"
-      sha256 "a303960dd039bd90e9a7ab514e864a4dc25c30fbc681314f9d9b2c7132e795f0"
+      url "https://github.com/seeeeeeong/tetherless/releases/download/v0.8.2/Tetherless-macos.zip"
+      sha256 "587769ca61df6849f77ba7d45d250c15e0846fbc40eb96ce16adf67399637987"
     end
   end
 
